@@ -24,10 +24,6 @@ The goal of this assignment was to demonstrate modern Android best practices, cl
   - Shimmer loading placeholders
   - Offline support with Room caching
 
-- **User Detail Screen**
-  - Full user profile with email, phone, address, company
-  - Back navigation with Compose
-
 - **Network & Offline Handling**
   - Detects internet availability
   - Shows cached data when offline
