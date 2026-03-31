@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">FutureCode</string>
+    <string name="splash_title">FutureCode</string>
+    <string name="user_list_title">User Directory</string>
+    <string name="user_detail_title">User Details</string>
+    <string name="search_hint">Search by name or email</string>
+    <string name="offline_banner">No internet connection. Showing cached data.</string>
+    <string name="empty_state">No users found.</string>
+    <string name="label_name">Name</string>
+    <string name="label_email">Email</string>
+    <string name="label_username">Username</string>
+    <string name="label_phone">Phone</string>
+    <string name="label_address">Address</string>
+    <string name="label_company">Company</string>
+</resources>

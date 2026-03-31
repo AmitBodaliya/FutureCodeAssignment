@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#205CFF</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="secondary">#1B998B</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="surface">#F7F8FB</color>
+    <color name="surface_variant">#E3E8F3</color>
+    <color name="on_surface">#1B1D28</color>
+    <color name="on_surface_variant">#5A6275</color>
+    <color name="outline">#D1D7E5</color>
+    <color name="error_container">#FFE4E7</color>
+    <color name="shimmer_base">#DDE3EE</color>
+</resources>
